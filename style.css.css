@@ -1,0 +1,66 @@
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: arial,Helvetica sans-serif;
+}
+
+body{
+    background: #f7E7CE;
+    color: #5a4a42;
+    line-height: 1.6;
+}
+
+header    {
+    background-color:#FADADD;
+    color: #7a4a5a;
+    text-align:center;
+    padding: 40px 20px 25px 20px;
+}
+
+foto-perfil style {
+    width: 110px;
+    border-radius: 8px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.perfil   {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav  {
+    margin-top: 20px;
+}
+
+header nav a {
+    color: #7a4a5a;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+section  {
+    background-color: #FFF9F9;
+    max-width: 800px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 25Px;
+    border-radius: 10px;
+}
+
+footer  {
+    text-align: center;
+    padding: 20px;
+    background-color: #FADADD;
+    color: #7a4a5a;
+    font-weight: bold;
+}
+
+
+
